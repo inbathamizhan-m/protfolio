@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="doc/logo.png">
+    <link rel="stylesheet" href="hpage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <title>Inba</title>
+
+    <style>
+        @keyframes t_b {
+            from {
+                transform: translateY(-30px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+
+        @keyframes l_r {
+            from {
+                transform: translate(-60px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translate(0);
+            }
+        }
+
+        @keyframes r_l {
+            from {
+                transform: translate(40px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translate(0);
+            }
+        }
+
+        @keyframes b_t {
+            from {
+                transform: translateY(60px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translate(0);
+            }
+        }
+
+        /* end */
+        /* skill section */
+        @keyframes rota {
+            from {
+                transform: rotate(30deg);
+                opacity: 0;
+            }
+
+            to {
+                transform: rotate(0deg);
+            }
+        }
+
+        @keyframes zoom_in {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes fade_up {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes map_fade {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+
+
+        section {
+            opacity: 0;
+        }
+
+        section.show {
+            opacity: 1;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <section id="head">
+        <h1>m_INBATHAMIZHAN</h1>
+        <ul class="navbar">
+            <li><a href="#hero">home</a></li>
+            <li><a href="#skill">skills</a></li>
+            <li><a href="#projects">projects</a></li>
+            <li><a href="#contact">contact</a></li>
+            <span></span>
+        </ul>
+    </section>
+    <section id="hero">
+        <div class="img-div">
+            <div class="cir-img">
+                <img src="doc/img1.png" class="img-shadow">
+            </div>
+            <img src="doc/img.png">
+        </div>
+
+        <div class="hero-text">
+            <h3>Hello I'm</h3>
+            <h1> <span>Mr </span>M.Inbathamizhan</h1>
+            <h2>And I'm a
+                <div class="text-con">
+                    <span class="text-type"></span>
+                    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+                    <script>
+                        var typed = new Typed(".text-type", {
+                            strings: ["programmer . .", "web developer . .", "freelance developer . ."],
+                            typeSpeed: 130,
+                            backSpeed: 90,
+                            loop: true
+                        })
+                    </script>
+                </div>
+            </h2>
+            <p>Hi, I'm a software developer who loves solving problems with code.
+                I build efficient, scalable, and user-focused solutions.
+                Turning complex problems into clean code.
+            </p>
+            <div class="icon">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+            </div>
+            <div class="butt">
+                <button>contact</button>
+                <button>qualification</button>
+            </div>
+        </div>
+    </section>
+    <section id="feture">
+        <div class="set">
+            <h1>8</h1>
+            <h2>+</h2>
+            <h3>Languages</h3>
+        </div>
+        <div class="set">
+            <h1>0</h1>
+            <h2>+</h2>
+            <h3>Experience</h3>
+        </div>
+        <div class="set">
+            <h1>2</h1>
+            <h2>+</h2>
+            <h3>Projects</h3>
+        </div>
+    </section>
+
+    <section id="skill">
+        <h1>skills</h1>
+        <div class="lang">
+            <img src="doc/c.png" alt="">
+            <div>
+                <h4>c language</h4>
+                <p>basic and advanced knowledge</p>
+            </div>
+        </div>
+        <div class="lang">
+            <img src="doc/c++.png" alt="">
+            <div>
+                <h4>c++ language</h4>
+                <p>basic and advanced knowledge</p>
+            </div>
+        </div>
+        <div class="lang">
+            <img src="doc/java.png" alt="">
+            <div>
+                <h4>java language</h4>
+                <p>basic and advanced knowledge</p>
+            </div>
+        </div>
+        <div class="lang">
+            <img src="doc/html.png" alt="">
+            <div>
+                <h4>html language</h4>
+                <p>basic and advanced knowledge</p>
+            </div>
+        </div>
+        <div class="lang">
+            <img src="doc/css.png" alt="">
+            <div>
+                <h4>Css language</h4>
+                <p>basic and advanced knowledge</p>
+            </div>
+        </div>
+        <div class="lang">
+            <img src="doc/php.png" alt="">
+            <div>
+                <h4>php language</h4>
+                <p>basic and advanced knowledge</p>
+            </div>
+        </div>
+        <div class="lang">
+            <img src="doc/c_.png" alt="">
+            <div>
+                <h4>c# language</h4>
+                <p>basic and advanced knowledge</p>
+            </div>
+        </div>
+        <div class="lang">
+            <img src="doc/python.png" alt="">
+            <div>
+                <h4>python language</h4>
+                <p>basic and advanced knowledge</p>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <h1>Projects</h1>
+        <div class="pro">
+            <div class="im"><img src="doc/about2.png"></div>
+            <h2>nursery ecommerce web:</h2>
+            <div class="text">
+                <h3>Ecommerce website for plant nursery that sells plants online </h3>
+                <span>html</span><span>css</span><span>js</span><span>py</span>
+            </div>
+        </div>
+        <div class="pro">
+            <div class="im"><img src="doc/portpolio.jpeg"></div>
+            <h2>portfolio web:</h2>
+            <div class="text">
+                <h3>Ecommerce website for plant nursery that sells plants online </h3>
+                <span>html</span><span>css</span><span>js</span><span>py</span>
+            </div>
+        </div>
+    </section>
+    <br><br><br><br>
+
+    <section id="contact">
+        <h1>Contact</h1>
+        <div class="detials">
+            <span>GET IN TOUCH</span>
+            <h2>Visit or Contact me for more informations</h2>
+            <h3>Office</h3>
+            <div>
+                <li>
+                    <i class="fa-regular fa-map"></i>
+                    <p>: No.13 muthunager thirukandasvaram nellikkupam cuddalor</p>
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone"></i>
+                    <p>: 9884969877</p>
+                </li>
+                <li>
+                    <i class="fa-solid fa-at"></i>
+                    <p>: thamizhaninba393@email.com</p>
+                </li>
+                <li>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <p>: ******************</p>
+                </li>
+            </div>
+        </div>
+        <div class="map-container">
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3906.073217793162!2d79.76671917448213!3d11.759892788455115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5498f22ccc2157%3A0x962571751d010b9e!2sSt.%20Josephs%20College%20of%20Arts%20and%20Science!5e0!3m2!1sen!2sin!4v1771475318566!5m2!1sen!2sin"
+                width="550" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+    </section>
+    <section id="thank">
+        <h1>thank you for visiting us</h1>
+    </section>
+
+    <script>
+        const sections = document.querySelectorAll("section");
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("show");
+
+                    // Apply animation based on section id
+                    if (entry.target.id === "head") {
+                        entry.target.querySelector("h1").style.animation = "t_b 1.5s ease forwards";
+                        entry.target.querySelector(".navbar").style.animation = "t_b 1.5s ease forwards";
+                    }
+
+                    if (entry.target.id === "hero") {
+                        entry.target.querySelector(".img-div").style.animation = "l_r 1.5s ease forwards";
+                        entry.target.querySelector(".hero-text").style.animation = "r_l 1.5s ease forwards";
+                    }
+
+                    if (entry.target.id === "feture") {
+                        entry.target.style.animation = "b_t 1.5s ease forwards";
+                    }
+
+                    if (entry.target.id === "skill") {
+                        entry.target.querySelectorAll(".lang img").forEach(el => {
+                            el.style.animation = "rota 1.5s ease forwards";
+                        });
+                        entry.target.querySelectorAll(".lang div").forEach(el => {
+                            el.style.animation = "r_l 1.5s ease forwards";
+                        });
+                    }
+                    if (entry.target.id === "projects") {
+                        entry.target.querySelectorAll(".pro").forEach(el => {
+                            el.style.animation = "zoom_in 1.5s ease forwards";
+                        });
+                    }
+                    if (entry.target.id === "contact") {
+                        entry.target.querySelector(".detials").style.animation = "fade_up 1.2s ease forwards";
+
+                        const map = entry.target.querySelector(".map-container");
+                        map.style.animation = "map_fade 1s ease forwards";
+                        map.style.animationDelay = "0.3s";
+
+                    }
+
+
+
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+
+</body>
+
+</html>
